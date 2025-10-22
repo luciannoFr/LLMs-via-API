@@ -1,0 +1,28 @@
+# Trabajo De LLMs
+
+## Pasos a seguir
+
+1. Clonar o copiar el repositorio al equipo.
+
+  ```bash
+git clone  "https://github.com/luciannoFr/LLMs-via-API"
+  ```
+2. Crear y activar un entorno virtual:
+    - Windows:
+      ```
+      python -m venv venv
+      venv\Scripts\activate
+      ```
+    - macOS / Linux:
+      ```
+      python3 -m venv venv
+      source venv/bin/activate
+      ```
+3. Instalar dependencias:
+    ```
+    pip install -r requirements.txt
+    ```
+
+## respuesta a consignas
+
+Para un escenario de startup con bajo presupuesto, elegí la API de Gemini, ya que es más barata ("pay-as-you-go") y mucho más rápida de implementar para un prototipo. Vertex AI es más potente para empresas grandes que necesitan más seguridad y personalización, pero es demasiado complejo y caro para este caso.
